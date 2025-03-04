@@ -27,6 +27,14 @@ Jako polar flow (nebo podobné) + na hlavní obrazovce na kalendáři dvě tlač
 - Notifikace (na komentáře a odpovědi při sdílení i jiné)
 - Kód bude dobře dokumentovaný, strukturovaný a verzován. Připravenost na budoucí rozšíření (modulární architektura).
 - Dodržování základních pravidel přístupnosti (dostatečný kontrast, alternativní texty pro obrázky).
+- Optimalizace pro různé platformy (mobil, tablet, desktop) a následná podpora.
+
+### User stories
+- Jako uživatel se chci zaregistrovat do aplikace a vyplnit základní údaje, abych mohl sledovat svůj pokrok.
+- Jako uživatel chci mít možnost přidat do svého plánu nové cviky, abych si mohl vytvořit trénink na míru.
+- Jako uživatel chci synchronizovat data z chytrých hodinek (prostřednictvím webových API), abych nemusel ručně zadávat spálené kalorie a kroky.
+- Jako uživatel chci dostávat upozornění, když mám naplánovaný trénink, abych na něj nezapomněl.
+- Jako uživatel chci vidět statistiky mého pokroku v čase (grafy a přehledy), abych věděl, jestli se zlepšuji.
 
 ### Grafická předloha
 Screenshoty z polar flow jsou jen pro návrh rozložení styl můžeme určit odlišný. Pro jednotnost řekněme že to budeme stylizovat do modré barvy (zadavatel nespecifikoval a je mu to fuk)
