@@ -1,10 +1,10 @@
 # Konkrétnější specifikace
 ## Team:
-Robin – backend
-Ondra – frontend
-Kuba – fullstack
-Martin – swingeneer
-Michal – Manažer/analitik
+- Robin – backend
+- Ondra – frontend
+- Kuba – fullstack
+- Martin – swingeneer
+- Michal – Manažer/analitik
 
 ## Zadání od Štolfy:
 Každý tým má 15 min slot, kdy bude reflektovat minimálně:
