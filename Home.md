@@ -1,10 +1,10 @@
 # Konkrétnější specifikace
 ## Team:
-- Robin – backend
-- Ondra – frontend
-- Kuba – fullstack
-- Martin – swingeneer
-- Michal – Manažer/analitik
+- Robin – Backend
+- Ondra – SWI
+- Kuba – Frontend
+- Martin – SWI
+- Michal – Manažer/analytik/CEO
 
 ## Zadání od Štolfy:
 Každý tým má 15 min slot, kdy bude reflektovat minimálně:
@@ -29,7 +29,13 @@ Jako polar flow (nebo podobné) + na hlavní obrazovce na kalendáři dvě tlač
 - Dodržování základních pravidel přístupnosti (dostatečný kontrast, alternativní texty pro obrázky).
 - Optimalizace pro různé platformy (mobil, tablet, desktop) a následná podpora.
 
-### FURPS Analíza
+### Funkční analýza
+- Kdo? Zájemci o sport, popřípadě sportovci pro monitorování aktivity
+- Co? Strukturovaná data v rámci uživatelských vstupů, popřípadě reakce na signály od klienta
+- Kde? Mobilní telefony, webová rozhraní, hodinky
+- Kdy? Před a po sportovní aktivitě
+- Jak? V rámci HTTP požadavků a následné serializaci a uložení do databáze
+- Proč? Zvýšení informovanosti uživatele o sportovních aktivitách
 
 ### Usecase
 ![UseCase](https://github.com/user-attachments/assets/689b1f47-9bc6-4987-ab9a-d6fd85a9d9f1)
