@@ -29,12 +29,21 @@ Jako polar flow (nebo podobné) + na hlavní obrazovce na kalendáři dvě tlač
 - Dodržování základních pravidel přístupnosti (dostatečný kontrast, alternativní texty pro obrázky).
 - Optimalizace pro různé platformy (mobil, tablet, desktop) a následná podpora.
 
+### FURPS Analíza
+
+### Usecase
+![UseCase](https://github.com/user-attachments/assets/689b1f47-9bc6-4987-ab9a-d6fd85a9d9f1)
+
 ### User stories
 - Jako uživatel se chci zaregistrovat do aplikace a vyplnit základní údaje, abych mohl sledovat svůj pokrok.
 - Jako uživatel chci mít možnost přidat do svého plánu nové cviky, abych si mohl vytvořit trénink na míru.
 - Jako uživatel chci synchronizovat data z chytrých hodinek (prostřednictvím webových API), abych nemusel ručně zadávat spálené kalorie a kroky.
 - Jako uživatel chci dostávat upozornění, když mám naplánovaný trénink, abych na něj nezapomněl.
 - Jako uživatel chci vidět statistiky mého pokroku v čase (grafy a přehledy), abych věděl, jestli se zlepšuji.
+
+### Aktivitní diagramy
+![Activity1](https://github.com/user-attachments/assets/0ffb3204-8816-49e9-af34-81b6994a4b15)
+![Activity2](https://github.com/user-attachments/assets/bb23fb5b-82d1-4b96-81a7-8c45729f0393)
 
 ### Grafická předloha
 Screenshoty z polar flow jsou jen pro návrh rozložení styl můžeme určit odlišný. Pro jednotnost řekněme že to budeme stylizovat do modré barvy (zadavatel nespecifikoval a je mu to fuk)
@@ -43,4 +52,5 @@ Screenshoty z polar flow jsou jen pro návrh rozložení styl můžeme určit od
 ![Snímek obrazovky z 2025-03-04 10-00-31](https://github.com/user-attachments/assets/942c12db-8201-47b7-9e50-94c7d31315bf)
 ![Snímek obrazovky z 2025-03-04 10-01-50](https://github.com/user-attachments/assets/2f3e58ef-5ead-40f6-973c-96b44aa647bb)
 
-### FURPS Analíza
+
+
