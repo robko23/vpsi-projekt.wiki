@@ -53,12 +53,18 @@ Jako polar flow (nebo podobné) + na hlavní obrazovce na kalendáři dvě tlač
 
 ### Sekvenční diagramy
 ![Snímek obrazovky z 2025-03-10 08-15-58](https://github.com/user-attachments/assets/a1a111a4-b456-4516-a441-73f84883e29d)
+### Technologie
+Rozhodli jsme se začít v pythonu a použijeme asi django. Na tvorbu frontedndu (webové stránky) využijeme HTML.
 
 ### Grafická předloha
 Screenshoty z polar flow jsou jen pro návrh rozložení styl můžeme určit odlišný. Pro jednotnost řekněme že to budeme stylizovat do modré barvy (zadavatel nespecifikoval a je mu to fuk)
+
 ![Snímek obrazovky z 2025-03-03 16-52-31](https://github.com/user-attachments/assets/d4f22ab2-f7e6-4e12-8331-b4fa7b9a0045)
+
 ![Snímek obrazovky z 2025-03-03 16-51-22](https://github.com/user-attachments/assets/394c38bd-523e-4791-9583-cea81e2cbe52)
+
 ![Snímek obrazovky z 2025-03-04 10-00-31](https://github.com/user-attachments/assets/942c12db-8201-47b7-9e50-94c7d31315bf)
+
 ![Snímek obrazovky z 2025-03-04 10-01-50](https://github.com/user-attachments/assets/2f3e58ef-5ead-40f6-973c-96b44aa647bb)
 
 
