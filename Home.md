@@ -6,7 +6,7 @@
 - Martin – SWI
 - Michal – Manažer/analytik/CEO
 
-## Zadání od Štolfy:
+## Zadání ze Školy:
 Každý tým má 15 min slot, kdy bude reflektovat minimálně:
 - Co se udělalo a co se plánuje dělat a feedback od zákazníka - Postupně se pracuje na požadavcích, architektuře, funkčnosti, atd atd. – agilní vývoj
 - Rychlé představení / retrospektiva procesů vývoje - jak má nastavenou spolupráci (role, postupy, nástroje), jaké technologie, jaké postupy vývoje (vodopádový model? agilní vývoj), jaké jsou problémy z hlediska procesů a na co se zaměří do další prezentace.
@@ -51,12 +51,14 @@ Jako polar flow (nebo podobné) + na hlavní obrazovce na kalendáři dvě tlač
 ![Activity1](https://github.com/user-attachments/assets/0ffb3204-8816-49e9-af34-81b6994a4b15)
 ![Activity2](https://github.com/user-attachments/assets/bb23fb5b-82d1-4b96-81a7-8c45729f0393)
 
+### Sekvenční diagramy
+![Snímek obrazovky z 2025-03-10 08-15-58](https://github.com/user-attachments/assets/a1a111a4-b456-4516-a441-73f84883e29d)
+
 ### Grafická předloha
 Screenshoty z polar flow jsou jen pro návrh rozložení styl můžeme určit odlišný. Pro jednotnost řekněme že to budeme stylizovat do modré barvy (zadavatel nespecifikoval a je mu to fuk)
 ![Snímek obrazovky z 2025-03-03 16-52-31](https://github.com/user-attachments/assets/d4f22ab2-f7e6-4e12-8331-b4fa7b9a0045)
 ![Snímek obrazovky z 2025-03-03 16-51-22](https://github.com/user-attachments/assets/394c38bd-523e-4791-9583-cea81e2cbe52)
 ![Snímek obrazovky z 2025-03-04 10-00-31](https://github.com/user-attachments/assets/942c12db-8201-47b7-9e50-94c7d31315bf)
 ![Snímek obrazovky z 2025-03-04 10-01-50](https://github.com/user-attachments/assets/2f3e58ef-5ead-40f6-973c-96b44aa647bb)
-
 
 
